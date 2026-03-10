@@ -1,0 +1,214 @@
+{
+  "name": "少岐·底牌AI 专属技能市场",
+  "description": "为情感关系分析、内容量产、自媒体运营、AI智能体开发精选的WorkBuddy技能合集",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "blog-writer",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/blog-writer"
+      },
+      "description": "专业博客文章写作助手，支持多种写作风格和SEO优化"
+    },
+    {
+      "name": "brand-voice-profile",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/brand-voice-profile"
+      },
+      "description": "品牌声音档案建立，保持内容风格一致性"
+    },
+    {
+      "name": "academic-deep-research",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/academic-deep-research"
+      },
+      "description": "深度学术研究助手，多源信息整合与分析"
+    },
+    {
+      "name": "best-image-generation",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/best-image-generation"
+      },
+      "description": "最优图像生成策略，自动选择最佳AI绘图方案"
+    },
+    {
+      "name": "data-analyst",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/data-analyst"
+      },
+      "description": "数据分析专家，支持CSV/Excel数据洞察与可视化"
+    },
+    {
+      "name": "agent-brain",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/agent-brain"
+      },
+      "description": "AI智能体核心推理增强，提升复杂任务处理能力"
+    },
+    {
+      "name": "agent-team-orchestration",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/agent-team-orchestration"
+      },
+      "description": "多智能体团队协作编排，并行处理复杂工作流"
+    },
+    {
+      "name": "agent-memory-ultimate",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/agent-memory-ultimate"
+      },
+      "description": "终极记忆管理系统，跨会话保持上下文连续性"
+    },
+    {
+      "name": "agent-deep-research",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/agent-deep-research"
+      },
+      "description": "智能体深度研究模式，自主搜索与信息综合"
+    },
+    {
+      "name": "advanced-skill-creator",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/advanced-skill-creator"
+      },
+      "description": "高级技能创建器，快速构建自定义AI技能"
+    },
+    {
+      "name": "bluesky",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/bluesky"
+      },
+      "description": "Bluesky社交平台内容发布与互动管理"
+    },
+    {
+      "name": "bird",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/bird"
+      },
+      "description": "Twitter/X平台内容管理与发布助手"
+    },
+    {
+      "name": "elevenlabs-tts",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/elevenlabs-tts"
+      },
+      "description": "ElevenLabs高质量AI语音合成，支持多语言克隆"
+    },
+    {
+      "name": "assemblyai-transcribe",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/assemblyai-transcribe"
+      },
+      "description": "AssemblyAI语音转文字，支持会议记录与字幕生成"
+    },
+    {
+      "name": "b2c-marketing",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/b2c-marketing"
+      },
+      "description": "B2C营销策略助手，用户增长与转化优化"
+    },
+    {
+      "name": "brand-guidelines",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/brand-guidelines"
+      },
+      "description": "品牌规范管理，确保所有内容符合品牌标准"
+    },
+    {
+      "name": "csv-pipeline",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/csv-pipeline"
+      },
+      "description": "CSV数据处理流水线，批量数据清洗与转换"
+    },
+    {
+      "name": "canva-connect",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/canva-connect"
+      },
+      "description": "Canva设计平台集成，AI辅助图文内容创作"
+    },
+    {
+      "name": "ai-video-gen",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/ai-video-gen"
+      },
+      "description": "AI视频生成助手，文字转视频内容创作"
+    },
+    {
+      "name": "youtube-transcript",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/youtube-transcript"
+      },
+      "description": "YouTube视频字幕提取与内容分析"
+    },
+    {
+      "name": "affiliate-master",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/affiliate-master"
+      },
+      "description": "联盟营销管理专家，渠道追踪与收益优化"
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "source": {
+        "source": "github",
+        "repo": "openclaw/skills",
+        "path": "skills/steipete/dispatching-parallel-agents"
+      },
+      "description": "并行智能体调度，大规模任务分发与聚合"
+    },
+    {
+      "name": "ai-flow-kit",
+      "source": {
+        "source": "github",
+        "repo": "asiazhang/ai-flow-kit",
+        "path": "plugins/ai-kit"
+      },
+      "description": "AI工作流辅助工具集，提供分支变更摘要等实用命令"
+    }
+  ]
+}
